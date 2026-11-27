@@ -35,8 +35,8 @@ window.SITE_DATA = {
     scholar: "", // Add Google Scholar URL when ready
     lastUpdated: "2026/11/27",
     bannerMotto: {
-      en: "Exploring General & Impactful Multimodal Intelligence",
-      zh: "探索兼具通用性与影响力的多模态智能体与推理"
+      en: "Beyond the Blue Sky · General & Impactful Multimodal Intelligence",
+      zh: "苍穹之下 · 探索兼具通用性与影响力的多模态智能"
     },
     bio: {
       en: [
@@ -55,8 +55,8 @@ window.SITE_DATA = {
       zh: "探索兼具通用性与深远影响力的研究方向。无论科研合作还是交流探讨，欢迎随时来信联系。"
     },
     quoteLabel: {
-      en: "RESEARCH PHILOSOPHY · 初心",
-      zh: "科研初心 · RESEARCH PHILOSOPHY"
+      en: "ADVENTURE & PHILOSOPHY · 科研初心",
+      zh: "科研初心 · ADVENTURE & PHILOSOPHY"
     }
   },
 
@@ -180,8 +180,8 @@ window.SITE_DATA = {
       location: { en: "Hangzhou, China", zh: "中国 · 杭州" },
       org: { en: "Zhejiang University (ZJU)", zh: "浙江大学（985）" },
       abbr: "ZJU",
-      glow: "rgba(88, 96, 155, 0.16)",
-      badgeBg: "#58609b",
+      glow: "rgba(14, 165, 233, 0.20)",
+      badgeBg: "linear-gradient(135deg, #0284c7, #38bdf8)",
       role: { en: "M.S. in Computer Technology · Advised by Prof. Zuozhu Liu", zh: "计算机技术 · 硕士 · 导师：Prof. Zuozhu Liu" },
       bullets: {
         en: [
@@ -200,8 +200,8 @@ window.SITE_DATA = {
       location: { en: "Guangzhou, China", zh: "中国 · 广州" },
       org: { en: "South China Normal University (SCNU)", zh: "华南师范大学（211）" },
       abbr: "SCNU",
-      glow: "rgba(232, 138, 174, 0.16)",
-      badgeBg: "#c77d9e",
+      glow: "rgba(236, 124, 168, 0.16)",
+      badgeBg: "linear-gradient(135deg, #db709d, #f49ac1)",
       role: { en: "B.Eng. in Software Engineering · School of Artificial Intelligence", zh: "软件工程 · 本科 · 人工智能学院" },
       bullets: {
         en: [

@@ -1,28 +1,36 @@
 <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="opBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7f8fc"/><stop offset="100%" stop-color="#fbf7ef"/></linearGradient>
+    <linearGradient id="opBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f9ff"/>
+      <stop offset="72%" stop-color="#e5f4ff"/>
+      <stop offset="100%" stop-color="#fffbeb"/>
+    </linearGradient>
+    <linearGradient id="opPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
   </defs>
   <rect width="360" height="240" rx="12" fill="url(#opBg)"/>
-  <text x="18" y="28" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#29364b">TurnScope / AgentOPSD</text>
-  <rect x="260" y="13" width="84" height="21" rx="10.5" fill="#8b642c"/>
+  <text x="18" y="28" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#0f2942">TurnScope / AgentOPSD</text>
+  <rect x="260" y="13" width="84" height="21" rx="10.5" fill="url(#opPill)"/>
   <text x="302" y="27" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#fff">SR 69.6%</text>
 
-  <!-- Top two panels -->
-  <rect x="16" y="46" width="156" height="86" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="94" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#58609b">Shared-θ Self-Teacher</text>
-  <text x="94" y="85" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" fill="#303747">Student: π_θ(a_k | s_k)</text>
-  <text x="94" y="101" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" fill="#7467df">Teacher: π_θ(a_k | s_k, c⁺)</text>
-  <text x="94" y="120" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#42775e">0 Extra Inference Cost</text>
+  <rect x="16" y="46" width="156" height="86" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="94" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#0284c7">Shared-θ Self-Teacher</text>
+  <text x="94" y="85" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" fill="#17344f">Student: π_θ(a_k | s_k)</text>
+  <text x="94" y="101" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" fill="#be4b7d">Teacher: π_θ(a_k | s_k, c⁺)</text>
+  <text x="94" y="120" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#0d9488">0 Extra Inference Cost</text>
 
-  <rect x="184" y="46" width="160" height="86" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="264" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#42775e">Log-Odds Belief B_k</text>
-  <polyline points="198,116 226,110 256,82 292,76 330,75" fill="none" stroke="#58609b" stroke-width="2.6"/>
-  <circle cx="256" cy="82" r="4" fill="#42775e"/>
-  <text x="264" y="102" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#42775e">ΔB₂ = +0.48 MVP</text>
+  <rect x="184" y="46" width="160" height="86" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="264" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#0d9488">Log-Odds Belief B_k</text>
+  <polyline points="198,116 226,110 256,82 292,76 330,75" fill="none" stroke="#0ea5e9" stroke-width="2.6"/>
+  <circle cx="256" cy="82" r="4.2" fill="#ec7ca8" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="264" y="102" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#0d9488">ΔB₂ = +0.48 MVP</text>
 
-  <!-- Bottom bars -->
-  <rect x="16" y="144" width="328" height="80" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="28" y="164" font-family="Inter,sans-serif" font-size="9.5" font-weight="700" fill="#303747">WebShop 500-Task Test (Qwen2.5-3B + veRL/vLLM)</text>
-  <rect x="28" y="174" width="196" height="15" rx="4" fill="#cfd3e6"/><text x="232" y="185" font-family="Inter,sans-serif" font-size="9" fill="#59616c">GRPO: 63.2%</text>
-  <rect x="28" y="196" width="224" height="16" rx="4" fill="#58609b"/><text x="260" y="208" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#58609b">Ours: 69.6% (+6.4)</text>
+  <rect x="16" y="144" width="328" height="80" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="28" y="164" font-family="Inter,sans-serif" font-size="9.5" font-weight="700" fill="#17344f">WebShop 500-Task Test (Qwen2.5-3B + veRL/vLLM)</text>
+  <rect x="28" y="174" width="196" height="15" rx="4" fill="#bae6fd"/>
+  <text x="232" y="185" font-family="Inter,sans-serif" font-size="9" fill="#52718c">GRPO: 63.2%</text>
+  <rect x="28" y="196" width="224" height="16" rx="4" fill="#0284c7"/>
+  <text x="260" y="208" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#0284c7">Ours: 69.6% (+6.4)</text>
 </svg>

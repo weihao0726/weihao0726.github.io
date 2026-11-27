@@ -1,36 +1,43 @@
 <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="elBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7f8fc"/><stop offset="100%" stop-color="#f5f6fa"/></linearGradient>
+    <linearGradient id="elBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f9ff"/>
+      <stop offset="70%" stop-color="#e6f5ff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+    <linearGradient id="elPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#ec7ca8"/>
+    </linearGradient>
   </defs>
   <rect width="360" height="240" rx="12" fill="url(#elBg)"/>
-  <text x="18" y="28" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#29364b">Event-LoRA</text>
-  <rect x="248" y="13" width="96" height="21" rx="10.5" fill="#7467df"/>
+  <text x="18" y="28" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#0f2942">Event-LoRA</text>
+  <rect x="248" y="13" width="96" height="21" rx="10.5" fill="url(#elPill)"/>
   <text x="296" y="27" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#fff">NMRR 88.6%</text>
 
-  <!-- Left: 105 deg repulsion -->
-  <rect x="16" y="46" width="160" height="178" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="96" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#303747">105° Causal Masking</text>
-  <rect x="28" y="78" width="60" height="96" rx="6" fill="#eef0ff" opacity="0.8"/>
-  <line x1="30" y1="164" x2="164" y2="164" stroke="#cfd3e6" stroke-dasharray="3,2"/>
-  <line x1="88" y1="80" x2="88" y2="180" stroke="#cfd3e6" stroke-dasharray="3,2"/>
-  <line x1="88" y1="164" x2="156" y2="164" stroke="#58609b" stroke-width="3"/>
-  <line x1="88" y1="164" x2="70" y2="96" stroke="#7467df" stroke-width="3"/>
-  <path d="M108,164 A20,20 0 0,0 82,144" fill="none" stroke="#42775e" stroke-width="2"/>
-  <text x="106" y="142" font-family="Inter,sans-serif" font-size="10" font-weight="800" fill="#42775e">105°</text>
-  <text x="128" y="179" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#58609b">sg(h_old)</text>
-  <text x="54" y="96" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#7467df">h_new</text>
-  <text x="96" y="210" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" font-weight="700" fill="#42775e">Zero-Retrain Revival</text>
+  <rect x="16" y="46" width="160" height="178" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="96" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#17344f">105° Causal Masking</text>
+  <rect x="28" y="78" width="60" height="96" rx="6" fill="#e0f2fe" opacity="0.85"/>
+  <line x1="30" y1="164" x2="164" y2="164" stroke="#bae6fd" stroke-dasharray="3,2"/>
+  <line x1="88" y1="80" x2="88" y2="180" stroke="#bae6fd" stroke-dasharray="3,2"/>
+  <line x1="88" y1="164" x2="156" y2="164" stroke="#0284c7" stroke-width="3"/>
+  <line x1="88" y1="164" x2="70" y2="96" stroke="#ec7ca8" stroke-width="3"/>
+  <path d="M108,164 A20,20 0 0,0 82,144" fill="none" stroke="#0d9488" stroke-width="2"/>
+  <text x="106" y="142" font-family="Inter,sans-serif" font-size="10" font-weight="800" fill="#0d9488">105°</text>
+  <text x="128" y="179" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#0284c7">sg(h_old)</text>
+  <text x="54" y="96" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#be4b7d">h_new</text>
+  <text x="96" y="210" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.8" font-weight="700" fill="#0d9488">Zero-Retrain Revival</text>
 
-  <!-- Right top: SparseMax -->
-  <rect x="188" y="46" width="156" height="84" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="266" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#303747">SparseMax Exact-Zero</text>
-  <rect x="200" y="78" width="102" height="14" rx="4" fill="#7467df"/><text x="308" y="89" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#58609b">0.80</text>
-  <rect x="200" y="98" width="28" height="12" rx="4" fill="#8b94c5"/><text x="234" y="108" font-family="Inter,sans-serif" font-size="8.5" fill="#66748a">0.20 · Slot3 = 0</text>
+  <rect x="188" y="46" width="156" height="84" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="266" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#17344f">SparseMax Exact-Zero</text>
+  <rect x="200" y="78" width="102" height="14" rx="4" fill="#0ea5e9"/>
+  <text x="308" y="89" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#0284c7">0.80</text>
+  <rect x="200" y="98" width="28" height="12" rx="4" fill="#f49ac1"/>
+  <text x="234" y="108" font-family="Inter,sans-serif" font-size="8.5" fill="#52718c">0.20 · Slot3 = 0</text>
 
-  <!-- Right bottom: Metrics -->
-  <rect x="188" y="140" width="156" height="84" rx="10" fill="#fff" stroke="#e8e9ef"/>
-  <text x="200" y="160" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#58609b">TCPC-MM (1,500 traj)</text>
-  <text x="200" y="178" font-family="Inter,sans-serif" font-size="9" fill="#303747">• PA-Acc: 89.4%</text>
-  <text x="200" y="194" font-family="Inter,sans-serif" font-size="9" fill="#303747">• Fidelity: 99.2%</text>
-  <text x="200" y="210" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#42775e">• Overhead: +8.1% FLOPs</text>
+  <rect x="188" y="140" width="156" height="84" rx="10" fill="#ffffff" stroke="#d4ecfc"/>
+  <text x="200" y="160" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#0284c7">TCPC-MM (1,500 traj)</text>
+  <text x="200" y="178" font-family="Inter,sans-serif" font-size="9" fill="#17344f">• PA-Acc: 89.4%</text>
+  <text x="200" y="194" font-family="Inter,sans-serif" font-size="9" fill="#17344f">• Fidelity: 99.2%</text>
+  <text x="200" y="210" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#0d9488">• Overhead: +8.1% FLOPs</text>
 </svg>
