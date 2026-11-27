@@ -30,15 +30,15 @@
   <rect x="16" y="106" width="328" height="118" rx="10" fill="#ffffff" stroke="#d5e1f1"/>
   <text x="28" y="126" font-family="Inter,sans-serif" font-size="9.5" font-weight="700" fill="#122036">6-Benchmark Macro Avg (Qwen3-VL-4B)</text>
   <line x1="34" y1="204" x2="326" y2="204" stroke="#dde6f2"/>
-  <polyline points="54,174 142,190 230,185 316,142" fill="none" stroke="#1e4b8f" stroke-width="3"/>
-  <polyline points="142,190 316,162" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>
+  <polyline points="54,174 142,190 230,186 316,148" fill="none" stroke="#1e4b8f" stroke-width="3"/>
+  <polyline points="142,190 316,166" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>
   <circle cx="54" cy="174" r="3.5" fill="#64748b"/>
-  <text x="54" y="165" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#64748b">61.5</text>
+  <text x="54" y="164" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#64748b">61.5</text>
   <circle cx="142" cy="190" r="3.5" fill="#8f7030"/>
-  <text x="142" y="201" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#8f7030">58.8</text>
-  <circle cx="230" cy="185" r="3.5" fill="#1e4b8f"/>
-  <text x="230" y="198" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#1e4b8f">59.4</text>
-  <circle cx="316" cy="142" r="4.5" fill="#d4739a" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="308" y="136" text-anchor="end" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#1e4b8f">66.8% (+5.3pp)</text>
-  <text x="308" y="173" text-anchor="end" font-family="Inter,sans-serif" font-size="8.5" fill="#64748b">SFT→GRPO: 63.2%</text>
+  <text x="142" y="202" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#8f7030">58.8</text>
+  <circle cx="230" cy="186" r="3.5" fill="#1e4b8f"/>
+  <text x="230" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#1e4b8f">59.4</text>
+  <circle cx="316" cy="148" r="4.5" fill="#d4739a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="308" y="140" text-anchor="end" font-family="Inter,sans-serif" font-size="8.8" font-weight="800" fill="#1e4b8f">66.8% (+5.3pp)</text>
+  <text x="320" y="182" text-anchor="end" font-family="Inter,sans-serif" font-size="8.2" fill="#64748b">SFT→GRPO: 63.2%</text>
 </svg>

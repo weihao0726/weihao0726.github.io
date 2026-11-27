@@ -32,11 +32,11 @@
   <text x="307" y="85" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="#a8446f">DR 4.2%</text>
 
   <rect x="16" y="114" width="328" height="110" rx="10" fill="#ffffff" stroke="#d5e1f1"/>
-  <text x="28" y="134" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#122036">Pattern-Guided Harness Evolution (240 Held-Out Test)</text>
-  <line x1="32" y1="204" x2="328" y2="204" stroke="#dde6f2"/>
-  <polyline points="46,188 114,185 182,187 250,189 318,188" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>
-  <polyline points="46,188 114,171 182,159 250,151 318,142" fill="none" stroke="#1e4b8f" stroke-width="3"/>
-  <circle cx="318" cy="142" r="4.5" fill="#d4739a" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="310" y="136" text-anchor="end" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#1e4b8f">VideoDoctor: 67.3% (+12.1pp)</text>
-  <text x="310" y="200" text-anchor="end" font-family="Inter,sans-serif" font-size="8.5" fill="#64748b">Meta-Harness: 55.2%</text>
+  <text x="26" y="129" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#122036">Pattern-Guided Harness Evolution (240 Test)</text>
+  <line x1="32" y1="210" x2="328" y2="210" stroke="#dde6f2"/>
+  <polyline points="46,196 114,193 182,195 250,197 318,196" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3"/>
+  <polyline points="46,196 114,182 182,172 250,165 318,158" fill="none" stroke="#1e4b8f" stroke-width="3"/>
+  <circle cx="318" cy="158" r="4.5" fill="#d4739a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="312" y="148" text-anchor="end" font-family="Inter,sans-serif" font-size="8.8" font-weight="800" fill="#1e4b8f">VideoDoctor: 67.3% (+12.1pp)</text>
+  <text x="312" y="206" text-anchor="end" font-family="Inter,sans-serif" font-size="8.2" fill="#64748b">Meta-Harness: 55.2%</text>
 </svg>

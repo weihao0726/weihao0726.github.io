@@ -29,8 +29,8 @@
 
   <rect x="16" y="144" width="328" height="80" rx="10" fill="#ffffff" stroke="#d5e1f1"/>
   <text x="28" y="164" font-family="Inter,sans-serif" font-size="9.5" font-weight="700" fill="#122036">WebShop 500-Task Test (Qwen2.5-3B + veRL/vLLM)</text>
-  <rect x="28" y="174" width="196" height="15" rx="4" fill="#c8d8ee"/>
-  <text x="232" y="185" font-family="Inter,sans-serif" font-size="9" fill="#51627a">GRPO: 63.2%</text>
-  <rect x="28" y="196" width="224" height="16" rx="4" fill="#1e4b8f"/>
-  <text x="260" y="208" font-family="Inter,sans-serif" font-size="9.5" font-weight="800" fill="#1e4b8f">Ours: 69.6% (+6.4)</text>
+  <rect x="28" y="174" width="180" height="15" rx="4" fill="#c8d8ee"/>
+  <text x="215" y="185" font-family="Inter,sans-serif" font-size="9" fill="#51627a">GRPO: 63.2%</text>
+  <rect x="28" y="196" width="204" height="16" rx="4" fill="#1e4b8f"/>
+  <text x="239" y="208" font-family="Inter,sans-serif" font-size="9" font-weight="800" fill="#1e4b8f">Ours: 69.6% (+6.4)</text>
 </svg>
